@@ -1,26 +1,26 @@
 class Fencectl < Formula
   desc "Local-first AST security control plane for 12 AI coding agents"
   homepage "https://github.com/pineandpeat/fencectl"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.1.1/fencectl_0.1.1_darwin_arm64.tar.gz"
-      sha256 "60cda520f067a5be5e235670cc0bf1333510dd903e6395c2c3b07cbc0c374055"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.2.0/fencectl_0.2.0_darwin_arm64.tar.gz"
+      sha256 "4fa03f91084c5a31685b312bd7e87bd3a6558a55370f030a3bd3ff1ae1ccd2dd"
     else
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.1.1/fencectl_0.1.1_darwin_amd64.tar.gz"
-      sha256 "04c21667db12430ca91d2d70e2407ec6f8baed0f7a7ac2a2eef3557913c89e42"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.2.0/fencectl_0.2.0_darwin_amd64.tar.gz"
+      sha256 "4009e528c33fa49e4dcc36f81b41e44e644113ee07bd513ce10bef7e93e0b79f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.1.1/fencectl_0.1.1_linux_arm64.tar.gz"
-      sha256 "a2a77add9fc88908ee89ec63da92e062a955f7f946008ea078bdb61fb5ab52c0"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.2.0/fencectl_0.2.0_linux_arm64.tar.gz"
+      sha256 "458059a4a8d60ef7990412f4a606cd9f2e6f22757ef24882f3538c491704b354"
     else
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.1.1/fencectl_0.1.1_linux_amd64.tar.gz"
-      sha256 "a072a4bffd6804b5b033422a31b1e15117d9edf440825a2c2d759bfca6b53222"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.2.0/fencectl_0.2.0_linux_amd64.tar.gz"
+      sha256 "9a94cd75682e274dbac5dc71102ed39c097470fe8b44fa80ac152692e7c5dbf0"
     end
   end
 
@@ -30,6 +30,6 @@ class Fencectl < Formula
 
   test do
     assert_match "fencectl #{version}", shell_output("#{bin}/fencectl version")
-    assert_match "[ALLOW]", shell_output("#{bin}/fencectl check 'echo hello'")
+    assert_match "100.0%", shell_output("#{bin}/fencectl eval")
   end
 end
