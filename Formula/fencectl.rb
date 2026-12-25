@@ -1,26 +1,26 @@
 class Fencectl < Formula
   desc "Local-first AST security control plane for 12 AI coding agents"
   homepage "https://github.com/pineandpeat/fencectl"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.1/fencectl_0.5.1_darwin_arm64.tar.gz"
-      sha256 "f5de941948629db9a3899dcd18a4922c9a7fb8794406ec484fbf953f23535072"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.2/fencectl_0.5.2_darwin_arm64.tar.gz"
+      sha256 "8883ef5982e3314f8efc10a9f8b3c0331e4ae297e50b1ad9b4fe806483500ac6"
     else
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.1/fencectl_0.5.1_darwin_amd64.tar.gz"
-      sha256 "dcaf3b3ee7047b67f076505a95c70d1a09aae4c71aeed4c34b4abe3db6dd5d63"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.2/fencectl_0.5.2_darwin_amd64.tar.gz"
+      sha256 "f9074ff9e4edd5d9f29eaf6d6e0aefae37a4af2d8221c5140f96db1b335925fc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.1/fencectl_0.5.1_linux_arm64.tar.gz"
-      sha256 "d62cad4e1aa7b8755ed82ff458b6c3850e9375a9e4e2cc648d522a096c4695fa"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.2/fencectl_0.5.2_linux_arm64.tar.gz"
+      sha256 "d67224c2a2ee442bd1596a3006adecf9cd9fb02de9e83fc571d224bb46d81e29"
     else
-      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.1/fencectl_0.5.1_linux_amd64.tar.gz"
-      sha256 "38238f4fe28d0a5d73eed806952b4a844c978be4e2ca2ef23f4f732aad0300d3"
+      url "https://github.com/pineandpeat/fencectl/releases/download/v0.5.2/fencectl_0.5.2_linux_amd64.tar.gz"
+      sha256 "88ac0ebd4a6d8b549b0c194538bd1766c00e513ba15b785fd6f60498b59ee7a3"
     end
   end
 
