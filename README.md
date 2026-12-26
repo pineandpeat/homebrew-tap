@@ -2,6 +2,8 @@
 
 Install the [fencectl CLI](https://github.com/pineandpeat/fencectl) on macOS or Linux. The [formula](Formula/fencectl.rb) selects an archive for Apple Silicon, Intel Mac, Linux ARM64 or Linux x64. Homebrew checks the archive against its SHA-256 digest.
 
+For Intel Macs, prefer the `darwin_amd64.tar.gz` archive from [Releases](https://github.com/pineandpeat/fencectl/releases/latest). [Homebrew lists Intel macOS as Tier 3](https://docs.brew.sh/Support-Tiers). The [v1.4.0 tap test](https://github.com/pineandpeat/fencectl/actions/runs/51929190563/job/160554227409) passed on macOS 15 with a platform warning.
+
 ## Install and verify
 
 ```sh
