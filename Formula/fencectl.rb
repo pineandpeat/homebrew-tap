@@ -1,5 +1,5 @@
 class Fencectl < Formula
-  desc "Local-first 7-layer security control plane, OS kernel sandbox & Zero-Secret Broker for 12 AI coding agents"
+  desc "Check AI coding tool calls, repository configuration and staged changes"
   homepage "https://github.com/pineandpeat/fencectl"
   version "1.3.1"
   license "MIT"
